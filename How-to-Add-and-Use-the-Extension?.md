@@ -1,5 +1,5 @@
 ### How to Use Copy Content with Link Extension?
-1. Go to [This Link](https://github.com/SERG-UAlbany/copy-link-with-content/releases) to download "Copy.Content.With.link.zip"
+1. Go to [This Link](https://github.com/SERG-UAlbany/copy-link-with-content/releases/download/1.2/Copy.Content.With.link.zip) to download "Copy.Content.With.link.zip"
 2. Now Click below to access Video instructions.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/RlHz-LUv7Jk/0.jpg)](https://youtu.be/RlHz-LUv7Jk)
